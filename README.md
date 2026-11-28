@@ -58,6 +58,28 @@ Run the installer in the **same environment where Claude Code runs**:
 - Claude Code in WSL2 → run it inside WSL (`npx ...` there); it configures that WSL user's `~/.claude`.
 - Claude Code on macOS → run it in Terminal.
 
+### Troubleshooting: `EJSONPARSE` / `_npx/.../package.json`
+
+```text
+npm error code EJSONPARSE
+npm error path /root/.npm/_npx/<hash>/package.json
+npm error JSON.parse Unexpected end of JSON input while parsing empty string
+```
+
+This is a corrupted **npm npx cache** (a zero-byte `package.json` left by an interrupted or concurrent `npx` run), not a problem with this package. Clear the cache and retry:
+
+```bash
+rm -rf ~/.npm/_npx
+npx -y @aiif/claude-relay-check@latest install
+```
+
+If it persists, bypass npx with a global install:
+
+```bash
+npm install -g @aiif/claude-relay-check@latest
+claude-relay-check install
+```
+
 ## Commands
 
 ```bash
