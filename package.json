@@ -1,0 +1,49 @@
+{
+  "name": "@aiif/claude-relay-check",
+  "version": "0.1.0",
+  "description": "Claude Code plugin: live API relay authenticity statusline, Stop/SessionEnd verification, and optional /relay-check probe for Windows, WSL2 Ubuntu and macOS.",
+  "license": "AGPL-3.0",
+  "author": "aiif",
+  "type": "commonjs",
+  "main": "src/relay-check-lib.js",
+  "bin": {
+    "claude-relay-check": "bin/claude-relay-check.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "hooks",
+    "commands",
+    ".claude-plugin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "pack:check": "npm pack --dry-run"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aiif/claude-relay-check.git"
+  },
+  "homepage": "https://github.com/aiif/claude-relay-check#readme",
+  "bugs": {
+    "url": "https://github.com/aiif/claude-relay-check/issues"
+  },
+  "keywords": [
+    "claude-code",
+    "claude",
+    "plugin",
+    "statusline",
+    "relay",
+    "thinking-signature",
+    "verification",
+    "aiif"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

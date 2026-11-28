@@ -1,0 +1,34 @@
+{
+  "description": "Verify Claude Code API responses after each turn (Stop) and at session exit (SessionEnd), updating the live statusline below the input box with zero extra tokens.",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": [
+              "${CLAUDE_PLUGIN_ROOT}/src/relay-check-stop.js"
+            ],
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": [
+              "${CLAUDE_PLUGIN_ROOT}/src/relay-check-session-end.js"
+            ],
+            "timeout": 15,
+            "statusMessage": "正在汇总本会话中转验真结果..."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "relay-check",
+  "version": "0.1.0",
+  "description": "Live API relay authenticity statusline and Stop/SessionEnd verification for Claude Code (zero extra tokens on passive checks), with optional /relay-check active probe.",
+  "author": {
+    "name": "aiif",
+    "url": "https://github.com/aiif"
+  },
+  "homepage": "https://github.com/aiif/claude-relay-check#readme",
+  "repository": "https://github.com/aiif/claude-relay-check",
+  "license": "AGPL-3.0",
+  "keywords": [
+    "claude-code",
+    "statusline",
+    "relay",
+    "thinking-signature",
+    "verification"
+  ]
+}

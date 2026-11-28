@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "aiif",
+  "description": "aiif Claude Code plugins",
+  "owner": {
+    "name": "aiif",
+    "url": "https://github.com/aiif"
+  },
+  "plugins": [
+    {
+      "name": "relay-check",
+      "description": "Live API relay authenticity statusline and Stop/SessionEnd verification for Claude Code.",
+      "author": {
+        "name": "aiif"
+      },
+      "category": "security",
+      "source": "./"
+    }
+  ]
+}
