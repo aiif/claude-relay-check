@@ -2,7 +2,7 @@
   "name": "@aiif/claude-relay-check",
   "version": "0.1.0",
   "description": "Claude Code plugin: live API relay authenticity statusline, Stop/SessionEnd verification, and optional /relay-check probe for Windows, WSL2 Ubuntu and macOS.",
-  "license": "AGPL-3.0",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "aiif",
   "type": "commonjs",
   "main": "src/relay-check-lib.js",
